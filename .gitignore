@@ -4,9 +4,8 @@
 .vscode/launch.json
 .vscode/settings.json
 
-!doc
-!doc/**
-doc/ft_malcolm\ 3.0.pdf
+!docs
+!docs/**
 
 !images
 !images/**
